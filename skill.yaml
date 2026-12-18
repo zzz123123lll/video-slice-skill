@@ -1,0 +1,5 @@
+name: video_slice
+title: "视频切片"
+description: "Turn a local video or a user-authorized online video into publishable subtitle quote cards plus post copy: judgment-level theme positioning first, then sentence selection, frame sampling, stitching and per-image QA. Two strictly separated modes — preserve burned-in native subtitles exactly as pixels, or draw user-reviewed script lines onto real frames. Based on chengyi-ai/native-subtitle-quote-image (MIT) with an added content-production methodology layer."
+category: "Media"
+include_in_prompt: true
